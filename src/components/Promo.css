@@ -1,0 +1,27 @@
+.promo-card {
+  overflow: hidden; /* penting biar gambar ga keluar */
+  border-radius: 16px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.promo-card:hover {
+  transform: scale(1.05); /* ZOOM */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.detail-btn {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.detail-btn:hover {
+  background-color: #084298;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}

@@ -1,0 +1,25 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #fc62ff;
+  color: white;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo img {
+  width: 90px;
+  height: 90px;
+}
+
+.navbar-menu a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}

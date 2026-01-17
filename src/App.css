@@ -1,0 +1,41 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 20px;
+  background:#1e90ff;
+  color:white;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+  font-weight:600;
+}
+
+/* judul */
+.judul{
+  text-align:center;
+  margin-top:30px;
+}
+
+/* container konten */
+.destinasi-container,
+.promo-container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-top:10px;
+}
